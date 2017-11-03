@@ -1,5 +1,5 @@
 # Выбор проекта
-[1. Журнала доходов/расходов]()
+[1. Журнала доходов/расходов](https://github.com/zakolm/project_for_park_mail_c/wiki/Choose_Project#1-%D0%96%D1%83%D1%80%D0%BD%D0%B0%D0%BB%D0%B0-%D0%B4%D0%BE%D1%85%D0%BE%D0%B4%D0%BE%D0%B2%D1%80%D0%B0%D1%81%D1%85%D0%BE%D0%B4%D0%BE%D0%B2)
 
 [2. Умное расписание]()
 
