@@ -1,6 +1,6 @@
 # Общая информация для команды
-* [Общие понятия]()
-* [Описание создания merge-request в github]()
+* [Общие понятия](https://github.com/zakolm/project_for_park_mail_c/wiki/Info_for_team#%D0%9E%D0%B1%D1%89%D0%B8%D0%B5-%D0%BF%D0%BE%D0%BD%D1%8F%D1%82%D0%B8%D1%8F)
+* [Описание создания merge-request в github](https://github.com/zakolm/project_for_park_mail_c/wiki/Info_for_team#%D0%9E%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F-merge-request-%D0%B2-github)
 
 ### Позже появится code-style
 
